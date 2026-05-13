@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevo Ndovu Kangemi | Expert Custom Tailoring</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #111111;
+            --accent: #2ecc71; 
+            --white: #ffffff;
+            --bg-light: #f8f9fa;
+            --transition: all 0.3s ease;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: var(--primary); background: var(--bg-light); line-height: 1.6; }
+        h1, h2, h3, .impact { font-family: 'Oswald', sans-serif; text-transform: uppercase; }
+        
+        /* Navigation */
+        header { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 1rem 0; background: rgba(17, 17, 17, 0.98); border-bottom: 2px solid var(--accent); }
+        .nav-content { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        .logo-box { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--white); }
+        .elephant-svg { width: 45px; height: 45px; fill: var(--accent); }
+        .logo-text { font-size: 1.6rem; font-weight: 700; font-family: 'Oswald'; }
+        .logo-text span { color: var(--accent); }
+
+        /* Hero Section */
+        .hero { 
+            height: 90vh; 
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('1778692427402.jpg') center/cover no-repeat; 
+            display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white);
+            padding-top: 80px;
+        }
+        .hero-content h1 { font-size: 4rem; letter-spacing: 1px; line-height: 1.2; margin-bottom: 1.5rem; }
+        .hero-content p { font-size: 1.3rem; color: #ddd; margin-bottom: 2.5rem; max-width: 800px; margin-left: auto; margin-right: auto; }
+
+        /* Experience Banner */
+        .experience-banner { background: var(--primary); color: var(--white); padding: 4rem 0; text-align: center; }
+        .experience-banner h2 { color: var(--accent); margin-bottom: 1rem; }
+
+        /* Work Section */
+        .work-section { padding: 6rem 0; max-width: 1200px; margin: 0 auto; padding: 6rem 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 3rem; }
+        .card { background: var(--white); border-radius: 4px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: var(--transition); border: 1px solid #eee; }
+        .card:hover { transform: translateY(-10px); border-color: var(--accent); }
+        .card img { width: 100%; height: 380px; object-fit: cover; }
+        .card-info { padding: 1.5rem; text-align: center; }
+
+        /* Buttons */
+        .btn-whatsapp { background: #25d366; color: white; padding: 1.2rem 2.5rem; border-radius: 4px; font-weight: 700; text-decoration: none; display: inline-block; text-transform: uppercase; letter-spacing: 1px; transition: var(--transition); border: none; font-size: 1.1rem; cursor: pointer; }
+        .btn-whatsapp:hover { background: #1ebd59; transform: scale(1.05); }
+
+        /* Footer */
+        footer { background: #111; color: #aaa; padding: 5rem 0 2rem; text-align: center; }
+        .social-btn { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 1.1rem; display: block; margin: 1.5rem 0; }
+
+        /* Floating WhatsApp */
+        .whatsapp-float { position: fixed; bottom: 30px; right: 30px; background: #25d366; color: white; width: 65px; height: 65px; border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 1000; transition: transform 0.3s ease; }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/254769059452" class="whatsapp-float" target="_blank">
+        <svg style="width:38px;height:38px" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.5 2 2 6.5 2 12.04C2 13.81 2.46 15.5 3.33 17L2.03 21.79L7 20.47C8.47 21.44 10.22 22 12.04 22C17.57 22 22.07 17.5 22.07 12.04C22.07 6.5 17.57 2 12.04 2M16.19 15.5C16.06 15.85 15.53 16.17 15.14 16.24C14.77 16.3 14.31 16.35 12.68 15.68C10.59 14.81 9.25 12.69 9.15 12.54C9.05 12.4 8.28 11.39 8.28 10.35C8.28 9.3 8.81 8.8 9.04 8.57C9.23 8.39 9.53 8.3 9.82 8.3H10.74C11 8.3 11.23 8.29 11.45 8.8C11.71 9.42 12.33 11 12.41 11.15C12.5 11.3 12.58 11.5 12.47 11.72C12.35 11.94 12.26 12.04 12.12 12.21C11.97 12.38 11.83 12.57 11.69 12.74C11.55 12.91 11.39 13.09 11.56 13.41C11.74 13.72 12.35 14.71 13.25 15.5C14.41 16.54 15.35 16.86 15.67 17C16 17.13 16.3 17.11 16.5 16.88C16.76 16.58 17.06 16.1 17.35 15.72C17.65 15.34 18 15.3 18.3 15.42C18.6 15.54 20.21 16.33 20.54 16.5C20.87 16.67 21.1 16.75 21.17 16.9C21.23 17.03 21.23 17.74 20.91 18.06C20.4 18.57 18.56 20.12 16.19 15.5Z" /></svg>
+    </a>
+
+    <header>
+        <div class="nav-content">
+            <a href="#" class="logo-box">
+                <svg class="elephant-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12,2C10.89,2 10,2.89 10,4C10,5.11 10.89,6 12,6C13.11,6 14,5.11 14,4C14,2.89 13.11,2 12,2M10,22V19H14V22H10M17.15,10.63C16.92,10.23 16.5,10 16.03,10H7.97C7.5,10 7.08,10.23 6.85,10.63L5.05,13.73C4.81,14.13 4.81,14.62 5.05,15.03L6.85,18.13C7.08,18.53 7.5,18.76 7.97,18.76H16.03C16.5,18.76 16.92,18.53 17.15,18.13L18.95,15.03C19.19,14.62 19.19,14.13 18.95,13.73L17.15,10.63M16.03,17.26H7.97L6.68,15L7.97,12.74H16.03L17.32,15L16.03,17.26Z"/>
+                </svg>
+                <div class="logo-text">KEVO <span>NDOVU</span></div>
+            </a>
+            <a href="https://wa.me/254769059452" class="btn-whatsapp" style="padding: 0.6rem 1.2rem; font-size: 0.8rem;">Contact Kevo</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>PREMIUM CUSTOM TAILORING FOR THE TOUGHEST GEAR</h1>
+            <p>With years of professional experience, Kevo Ndovu specializes in durable bike covers and heavy-duty bags. We don't just sell—we design to your exact needs.</p>
+            <a href="https://wa.me/254769059452" class="btn-whatsapp">Discuss Your Custom Design</a>
+        </div>
+    </section>
+
+    <section class="experience-banner">
+        <div class="container">
+            <h2>WELL EXPERIENCED CRAFTSMANSHIP</h2>
+            <p>Every stitch is reinforced for maximum durability. Whether it's a unique bike seat or a specialized commercial bag, we deliver master-class quality that lasts for years.</p>
+        </div>
+    </section>
+
+    <section class="work-section">
+        <div class="text-center">
+            <h2 style="font-size: 2.8rem; margin-bottom: 10px;">WE BRING YOUR IDEAS TO LIFE</h2>
+            <p style="color: #666; font-size: 1.1rem; max-width: 700px; margin: 0 auto;">Have a unique design in mind? We are open to all new custom designs. This is your opportunity to get gear tailored specifically for you.</p>
+        </div>
+
+        <div class="grid">
+            <!-- Corrected alignment based on provided image feedback -->
+            <div class="card">
+                <img src="1778692427402.jpg">
+                <div class="card-info"><h3>Signature Bike Seat Covers</h3></div>
+            </div>
+            <div class="card">
+                <img src="1778691711263.jpg">
+                <div class="card-info"><h3>Industrial Cargo Bags</h3></div>
+            </div>
+            <div class="card">
+                <img src="1778691736141.jpg">
+                <div class="card-info"><h3>Tactical Gear Protection</h3></div>
+            </div>
+            <div class="card">
+                <img src="1778691805798.jpg">
+                <div class="card-info"><h3>Custom Handmade Backpacks</h3></div>
+            </div>
+            <div class="card">
+                <img src="1778691959284.jpg">
+                <div class="card-info"><h3>Precision-Fit Protection</h3></div>
+            </div>
+            <div class="card">
+                <img src="1778692370086.jpg">
+                <div class="card-info"><h3>Original Kevo Ndovu Branding</h3></div>
+            </div>
+            <div class="card">
+                <img src="1778692385033.jpg">
+                <div class="card-info"><h3>Heavy-Duty Material Detail</h3></div>
+            </div>
+            <div class="card">
+                <img src="1778691696070.jpg">
+                <div class="card-info"><h3>Custom Delivery Solutions</h3></div>
+            </div>
+            <div class="card">
+                <img src="1778692413828.jpg">
+                <div class="card-info"><h3>Professional Tailoring</h3></div>
+            </div>
+            <div class="card">
+                <img src="1778692436376.jpg">
+                <div class="card-info"><h3>Kangemi Expert Service</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="impact" style="font-size: 2rem; color: var(--white); margin-bottom: 1rem;">KEVO NDOVU KANGEMI</div>
+            <p>Your Opportunity for Premium, Custom-Tailored Protection</p>
+            <p style="margin-top: 10px;">📍 Kangemi, Nairobi, Kenya | 📞 +254 769 059452</p>
+            <a href="https://www.facebook.com/share/g/1JVezFT71M/" target="_blank" class="social-btn">Join Our Facebook Community</a>
+            <p style="font-size: 0.8rem; margin-top: 2rem;">&copy; 2026 Kevo Ndovu. Expertly Tailored for Strength.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
